@@ -12,7 +12,7 @@ A containerised forecasting service for Great Britain's half-hourly **grid carbo
 
 [![CI](https://github.com/Dash3210/gridcast/actions/workflows/ci.yml/badge.svg)](https://github.com/Dash3210/gridcast/actions/workflows/ci.yml) [![Nightly](https://github.com/Dash3210/gridcast/actions/workflows/nightly.yml/badge.svg)](https://github.com/Dash3210/gridcast/actions/workflows/nightly.yml)
 
-- **18 consecutive days recorded (`2026-11-02` to `2026-11-19`):** `lgbm-v2` scores `27.06` gCO2/kWh macro MAE (`n=278` settled periods) vs. `38.64` for `persistence-v0` (`n=1,622`), while publishing the frozen benchmark beside NESO (`39.118` vs. `11.666`, vintage unverified). See the [live scoreboard](https://dash3210.github.io/gridcast/).
+- **30 consecutive days recorded (`2026-11-02` to `2026-12-04`):** `lgbm-v2` scores `29.83` gCO2/kWh macro MAE (`n=1,594` settled periods across 18 daily issues) vs. `36.73` matched (`37.40` overall, `n=2,938`) for `persistence-v0`, while publishing the frozen 15-origin benchmark beside NESO (`39.118` vs. `53.741` persistence and `11.666` NESO, vintage unverified). See the [live scoreboard](https://dash3210.github.io/gridcast/).
 - **Leakage tests with mutation checks:** Features are restricted to values available at the `00:00 Europe/London` issue instant with a 3-hour actuals lag, enforced by tests that fail when future rows are injected.
 - **Proven CI accuracy gate:** [PR #1](https://github.com/Dash3210/gridcast/pull/1) submits a degraded feature set (`48.682` > `43.3379` gCO2/kWh threshold) where lint, typing, 337 unit tests, and Docker smoke checks pass, and CI fails specifically on `make eval`.
 
@@ -29,7 +29,7 @@ A containerised forecasting service for Great Britain's half-hourly **grid carbo
 | [Cryptogame](https://github.com/Dash3210/Cryptogame) | Cross-platform cryptogram puzzle app: 12 subject archives, daily cipher, timed mode, coin economy, 24 test suites | React Native, TypeScript (strict), Jest |
 | **Cricket outcome modelling** *(MSc dissertation)* | XGBoost, Random Forest, SVM, and Swin Transformer over ~38,000 deliveries with SHAP attribution | scikit-learn, XGBoost, PyTorch, SHAP |
 | **Cricket sequence modelling** *(research, paper in prep)* | LSTM, BiLSTM, GRU, and CNN with attention pooling across 5/10/15-ball contexts against gradient-boosted baselines | PyTorch |
-| **Medical image classification** | ResNet18/50, DenseNet121, and Swin benchmark on a 7-class white blood cell task | PyTorch |
+| **Medical image classification** | ResNet-18/50, DenseNet-121, and Swin benchmark on a 7-class white blood cell task (`85.62%` ResNet-18 test accuracy) | PyTorch |
 | **FairRide** | On-chain ridesharing: real-time reverse auction in Solidity on 300ms blocks, built in seven hours at Monad Blitz London | Solidity, Monad |
 
 ---
@@ -45,14 +45,14 @@ A containerised forecasting service for Great Britain's half-hourly **grid carbo
 ## Toolkit
 
 `Python` / `PyTorch` / `OpenCV` / `YOLO` / `scikit-learn` / `XGBoost` / `LightGBM` / `SHAP` /
-`FastAPI` / `Docker` / `GitHub Actions` / `SQL (PostgreSQL, MySQL)` / `MongoDB` /
+`FastAPI` / `Docker` / `GitHub Actions` / `SQL (MySQL)` / `MongoDB` /
 `AWS (SageMaker, S3)` / `Power BI` / `TypeScript`
 
 ---
 
 ## Open to
 
-**Machine Learning Engineer, Data Scientist, and Computer Vision Engineer** roles in London.
-Full right to work in the UK (no sponsorship required).
+**Machine Learning Engineer, Data Scientist, and Computer Vision Engineer** roles in London & across the UK.
+Full right to work in the UK (Graduate Visa to Feb 2028, no sponsorship required).
 
-[LinkedIn](https://www.linkedin.com/in/daksh-shah-24a4b9279) · dakshshah3210@gmail.com
+[LinkedIn](https://www.linkedin.com/in/daksh-shah-ml) · dakshshah3210@gmail.com
