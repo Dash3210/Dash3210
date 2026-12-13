@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg?v=3" alt="Daksh Shah — Machine learning engineer" width="100%">
+  <img src="./assets/banner.svg?v=4" alt="Daksh Shah — Machine learning engineer" width="100%">
 </p>
 
 Machine learning engineer working on computer vision, explainable AI, and production forecasting systems. First-Class Physics, then an MSc in Data Science & AI (Distinction). Focused on what breaks after a model ships: temporal data leakage, silent target drift, and CI gates that catch degradation before merge.
@@ -12,7 +12,7 @@ A containerised forecasting service for Great Britain's half-hourly **grid carbo
 
 [![CI](https://github.com/Dash3210/gridcast/actions/workflows/ci.yml/badge.svg)](https://github.com/Dash3210/gridcast/actions/workflows/ci.yml) [![Nightly](https://github.com/Dash3210/gridcast/actions/workflows/nightly.yml/badge.svg)](https://github.com/Dash3210/gridcast/actions/workflows/nightly.yml)
 
-- **30 consecutive days recorded (`2026-11-02` to `2026-12-04`):** `lgbm-v2` scores `29.83` gCO2/kWh macro MAE (`n=1,594` settled periods across 18 daily issues) vs. `36.73` matched (`37.40` overall, `n=2,938`) for `persistence-v0`, while publishing the frozen 15-origin benchmark beside NESO (`39.118` vs. `53.741` persistence and `11.666` NESO, vintage unverified). See the [live scoreboard](https://dash3210.github.io/gridcast/).
+- **41 days live (`2026-11-02` to `2026-12-12`):** `lgbm-v3` (3-hub wind/solar NWP + 3h generation mix) scores `22.39` gCO2/kWh live macro MAE (`n=462` settled periods) vs. `37.58` (`n=3,726`) for `persistence-v0` — and `22.52` vs. `27.08` (`+16.8%` skill) against verified at-issue NESO `/fw48h` snapshots (`n=296`). On the frozen 15-origin benchmark: `22.198` vs. `53.741` persistence (`75.0%` of the gap to `11.666` NESO closed). See the [live scoreboard](https://dash3210.github.io/gridcast/).
 - **Leakage tests with mutation checks:** Features are restricted to values available at the `00:00 Europe/London` issue instant with a 3-hour actuals lag, enforced by tests that fail when future rows are injected.
 - **Proven CI accuracy gate:** [PR #1](https://github.com/Dash3210/gridcast/pull/1) submits a degraded feature set (`48.682` > `43.3379` gCO2/kWh threshold) where lint, typing, 337 unit tests, and Docker smoke checks pass, and CI fails specifically on `make eval`.
 

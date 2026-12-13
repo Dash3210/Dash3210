@@ -33,48 +33,48 @@
   <text class="sans meta" x="64" y="216">Computer vision, explainable AI, and production forecasting</text>
   <text class="mono panel-sub" x="64" y="248">London, UK  ·  MSc Data Science &amp; AI (Distinction)</text>
 
-  <!-- Right moment: real gridcast live scoreboard panel (2026-11-19, 18 days recorded) -->
+  <!-- Right moment: real gridcast live scoreboard panel (lgbm-v3 live, 2026-11-02 to 2026-12-12) -->
   <rect x="768" y="48" width="448" height="224" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
 
   <text class="sans panel-title" x="792" y="80">gridcast · Live 48h carbon forecast</text>
-  <text class="mono panel-sub" x="1192" y="80" text-anchor="end">18d settled</text>
+  <text class="mono panel-sub" x="1192" y="80" text-anchor="end">41d live · lower is better</text>
   <line x1="792" y1="96" x2="1192" y2="96" stroke="#21262d" stroke-width="1"/>
 
   <!-- Two clean scalar comparisons -->
-  <text class="sans kpi-lbl" x="792" y="120">lgbm-v2 macro MAE</text>
-  <text class="mono kpi-val" x="792" y="152" style="fill:#38bdf8;">27.06</text>
+  <text class="sans kpi-lbl" x="792" y="120">lgbm-v3 macro MAE</text>
+  <text class="mono kpi-val" x="792" y="152" style="fill:#38bdf8;">22.39</text>
   <text class="mono panel-sub" x="878" y="152">gCO2/kWh</text>
 
   <text class="sans kpi-lbl" x="1004" y="120">persistence-v0 MAE</text>
-  <text class="mono kpi-val" x="1004" y="152">38.64</text>
+  <text class="mono kpi-val" x="1004" y="152">37.58</text>
   <text class="mono panel-sub" x="1090" y="152">gCO2/kWh</text>
 
-  <!-- Real horizon-bucket bars (max scale 50 gCO2/kWh -> width 84px max; persistence gray vs lgbm-v2 cyan) -->
+  <!-- Real horizon-bucket bars (scale: 45 gCO2/kWh -> 126px max; persistence gray vs lgbm-v3 cyan) -->
   <line x1="792" y1="172" x2="1192" y2="172" stroke="#21262d" stroke-width="1"/>
 
-  <!-- 0-12h: lgbm 26.90 vs pers 31.04 -->
+  <!-- 0-12h: lgbm-v3 23.48 vs pers 29.72 -->
   <text class="mono axis" x="792" y="196">0-12h</text>
-  <rect x="852" y="185" width="90" height="6" rx="2" fill="#30363d"/>
-  <rect x="852" y="193" width="78" height="6" rx="2" fill="#38bdf8"/>
+  <rect x="852" y="185" width="83" height="6" rx="2" fill="#30363d"/>
+  <rect x="852" y="193" width="66" height="6" rx="2" fill="#38bdf8"/>
 
-  <!-- 12-24h: lgbm 38.82 vs pers 40.06 -->
+  <!-- 12-24h: lgbm-v3 16.20 vs pers 36.65 -->
   <text class="mono axis" x="792" y="218">12-24h</text>
-  <rect x="852" y="207" width="116" height="6" rx="2" fill="#30363d"/>
-  <rect x="852" y="215" width="112" height="6" rx="2" fill="#38bdf8"/>
+  <rect x="852" y="207" width="103" height="6" rx="2" fill="#30363d"/>
+  <rect x="852" y="215" width="45" height="6" rx="2" fill="#38bdf8"/>
 
-  <!-- 24-36h: lgbm 30.95 vs pers 39.95 -->
+  <!-- 24-36h: lgbm-v3 28.57 vs pers 42.87 -->
   <text class="mono axis" x="1004" y="196">24-36h</text>
-  <rect x="1064" y="185" width="116" height="6" rx="2" fill="#30363d"/>
-  <rect x="1064" y="193" width="90" height="6" rx="2" fill="#38bdf8"/>
+  <rect x="1064" y="185" width="120" height="6" rx="2" fill="#30363d"/>
+  <rect x="1064" y="193" width="80" height="6" rx="2" fill="#38bdf8"/>
 
-  <!-- 36-48h: lgbm 11.67 vs pers 43.51 -->
+  <!-- 36-48h: lgbm-v3 22.10 vs pers 41.10 -->
   <text class="mono axis" x="1004" y="218">36-48h</text>
-  <rect x="1064" y="207" width="126" height="6" rx="2" fill="#30363d"/>
-  <rect x="1064" y="215" width="34" height="6" rx="2" fill="#38bdf8"/>
+  <rect x="1064" y="207" width="115" height="6" rx="2" fill="#30363d"/>
+  <rect x="1064" y="215" width="62" height="6" rx="2" fill="#38bdf8"/>
 
   <!-- Quiet legend -->
   <rect x="792" y="245" width="8" height="8" rx="2" fill="#38bdf8"/>
-  <text class="sans axis" x="806" y="253">lgbm-v2 (n=278)</text>
+  <text class="sans axis" x="806" y="253">lgbm-v3 (n=462)</text>
   <rect x="920" y="245" width="8" height="8" rx="2" fill="#30363d"/>
-  <text class="sans axis" x="934" y="253">persistence-v0 (n=1,622)</text>
+  <text class="sans axis" x="934" y="253">persistence-v0 (n=3,726)</text>
 </svg>
