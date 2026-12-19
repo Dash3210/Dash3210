@@ -12,7 +12,9 @@ A containerised forecasting service for Great Britain's half-hourly **grid carbo
 
 [![CI](https://github.com/Dash3210/gridcast/actions/workflows/ci.yml/badge.svg)](https://github.com/Dash3210/gridcast/actions/workflows/ci.yml) [![Nightly](https://github.com/Dash3210/gridcast/actions/workflows/nightly.yml/badge.svg)](https://github.com/Dash3210/gridcast/actions/workflows/nightly.yml)
 
-- **41 days live (`2026-11-02` to `2026-12-12`):** `lgbm-v3` (3-hub wind/solar NWP + 3h generation mix) scores `22.39` gCO2/kWh live macro MAE (`n=462` settled periods) vs. `37.58` (`n=3,726`) for `persistence-v0` — and `22.52` vs. `27.08` (`+16.8%` skill) against verified at-issue NESO `/fw48h` snapshots (`n=296`). On the frozen 15-origin benchmark: `22.198` vs. `53.741` persistence (`75.0%` of the gap to `11.666` NESO closed). See the [live scoreboard](https://dash3210.github.io/gridcast/).
+<!-- gridcast-live-start -->
+- **48 days live (`2026-11-02` to `2026-12-19`):** `lgbm-v3` (3-hub wind/solar NWP + 3h generation mix) scores `21.36` gCO2/kWh live macro MAE (`n=671` settled periods) vs. `38.11` (`n=4,031`) for `persistence-v0` — and `21.84` vs. `29.43` (`+25.8%` skill) against verified at-issue NESO `/fw48h` snapshots (`n=435`). On the frozen 15-origin benchmark: `22.198` vs. `53.741` persistence (`75.0%` of the gap to `11.666` NESO closed). See the [live scoreboard](https://dash3210.github.io/gridcast/).
+<!-- gridcast-live-end -->
 - **Leakage tests with mutation checks:** Features are restricted to values available at the `00:00 Europe/London` issue instant with a 3-hour actuals lag, enforced by tests that fail when future rows are injected.
 - **Proven CI accuracy gate:** [PR #1](https://github.com/Dash3210/gridcast/pull/1) submits a degraded feature set (`48.682` > `43.3379` gCO2/kWh threshold) where lint, typing, 337 unit tests, and Docker smoke checks pass, and CI fails specifically on `make eval`.
 
